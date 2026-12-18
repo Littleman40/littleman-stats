@@ -1,125 +1,125 @@
 {
-  "generated_at": "2026-12-17T19:10:00.299Z",
+  "generated_at": "2026-12-18T19:05:41.779Z",
   "map": "415",
   "map_api_name": "nohesi_415",
-  "total_records_scraped": 14955,
-  "upstream_total": 14954,
+  "total_records_scraped": 16177,
+  "upstream_total": 16175,
   "filters": {
     "all": {
-      "total_runs": 14955,
+      "total_runs": 16177,
       "mode_split": {
-        "solo": 14920,
-        "crew": 35
+        "solo": 16141,
+        "crew": 36
       },
       "input_distribution": {
-        "0": 10858,
-        "1": 3047,
-        "2": 1050
+        "0": 11744,
+        "1": 3293,
+        "2": 1140
       },
       "traffic_distribution": {
-        "Heavy": 754,
-        "V2": 14199
+        "Heavy": 834,
+        "V2": 15341
       },
       "cars_tally": {
-        "nohesi_volkswagen_golf_r_mk8": 1311,
-        "nohesi_bmw_x5m_f95": 517,
-        "nohesi_toyota_gr_yaris": 95,
-        "nohesi_lamborghini_huracan_lp610": 615,
-        "nohesi_honda_s2000": 632,
-        "nohesi_mclaren_600lt_novitec": 743,
-        "nohesi_audi_r8_gt": 147,
-        "nohesi_bmw_m4_g82_adro_chris": 1177,
-        "nohesituned_dodge_viper": 443,
-        "nohesi_lamborghini_huracan_stj": 89,
-        "nohesi_bmw_m340i_g20_chris": 843,
-        "nohesi_mercedes_c63_coupe": 707,
-        "nohesi_mazda_rx7_fc_vlct": 628,
-        "nohesi_hellcat_charger": 429,
-        "nohesi_m5_e60_hjckd": 875,
-        "nohesi_bmw_x3m_f97_adro": 429,
-        "nohesi_c63_23": 607,
-        "nohesi_mercedes_a45_brabus": 423,
-        "nohesi_bmw_m3_g80": 757,
-        "nohesi_lamborghini_svj_63": 593,
-        "nohesi_lamborghini_urus_chris": 455,
-        "nohesi_lexus_lc500": 574,
-        "nohesi_ferrari_812_nlargo": 607,
-        "nohesi_brabus_rocket_900": 764,
-        "nohesi_mitsubishi_evo_x_varis_hjckd": 493,
+        "nohesi_volkswagen_golf_r_mk8": 1413,
+        "nohesi_bmw_x5m_f95": 570,
+        "nohesi_toyota_gr_yaris": 99,
+        "nohesi_lamborghini_huracan_lp610": 658,
+        "nohesi_honda_s2000": 674,
+        "nohesi_mclaren_600lt_novitec": 811,
+        "nohesi_audi_r8_gt": 150,
+        "nohesi_bmw_m4_g82_adro_chris": 1265,
+        "nohesituned_dodge_viper": 481,
+        "nohesi_lamborghini_huracan_stj": 92,
+        "nohesi_bmw_m340i_g20_chris": 906,
+        "nohesi_mercedes_c63_coupe": 758,
+        "nohesi_mazda_rx7_fc_vlct": 692,
+        "nohesi_hellcat_charger": 482,
+        "nohesi_m5_e60_hjckd": 951,
+        "nohesi_bmw_x3m_f97_adro": 469,
+        "nohesi_c63_23": 651,
+        "nohesi_mercedes_a45_brabus": 455,
+        "nohesi_bmw_m3_g80": 835,
+        "nohesi_lamborghini_urus_chris": 503,
+        "nohesi_lamborghini_svj_63": 642,
+        "nohesi_lexus_lc500": 605,
+        "nohesi_ferrari_812_nlargo": 651,
+        "nohesi_brabus_rocket_900": 820,
+        "nohesi_mitsubishi_evo_x_varis_hjckd": 542,
         "nohesi_vw_golf_r": 1,
         "nohesi_bimmerplug_m4": 1
       },
       "tyre_compound_distribution": {
-        "GRIP": 14454,
-        "REALISTIC": 214,
-        "RAIN": 220,
-        "DRIFT": 67
+        "GRIP": 15639,
+        "RAIN": 234,
+        "REALISTIC": 230,
+        "DRIFT": 74
       },
       "camera_distribution": {
-        "First Person Camera": 9970,
-        "Meta Camera": 139,
-        "Dashboard Camera": 789,
-        "Chase Camera": 3075,
-        "Custom Camera": 43,
-        "Hood Camera": 763,
-        "Bumper Camera": 176
+        "First Person Camera": 10776,
+        "Meta Camera": 152,
+        "Chase Camera": 3342,
+        "Dashboard Camera": 848,
+        "Custom Camera": 42,
+        "Hood Camera": 830,
+        "Bumper Camera": 187
       },
       "run_time_histogram": [
-        6559,
-        3492,
-        1841,
-        976,
-        646,
-        410,
-        275,
-        218,
-        185,
-        353
+        7106,
+        3783,
+        1973,
+        1047,
+        702,
+        442,
+        307,
+        236,
+        199,
+        382
       ],
       "rank_histogram": {
         "Listed": {
-          "crew": 24,
-          "solo": 7452
+          "crew": 25,
+          "solo": 8062
         },
         "Noticed": {
           "crew": 10,
-          "solo": 3730
+          "solo": 4036
         },
         "Marked": {
           "crew": 0,
-          "solo": 2243
+          "solo": 2426
         },
         "Licensed": {
           "crew": 0,
-          "solo": 748
+          "solo": 809
         },
         "Ghost": {
           "crew": 1,
-          "solo": 597
+          "solo": 646
         },
         "Sanctioned": {
           "crew": 0,
-          "solo": 135
+          "solo": 145
         },
         "Certified": {
           "crew": 0,
-          "solo": 15
+          "solo": 17
         }
       }
     },
     "crew": {
-      "total_runs": 35,
+      "total_runs": 36,
       "mode_split": {
         "solo": 0,
-        "crew": 35
+        "crew": 36
       },
       "input_distribution": {
-        "0": 24,
-        "1": 9,
-        "2": 2
+        "0": 25,
+        "1": 8,
+        "2": 3
       },
       "traffic_distribution": {
-        "V2": 30,
+        "V2": 31,
         "Heavy": 5
       },
       "cars_tally": {
@@ -133,12 +133,12 @@
         "nohesi_bmw_x3m_f97_adro": 2,
         "nohesi_bmw_m340i_g20_chris": 1,
         "nohesi_lexus_lc500": 1,
-        "nohesi_honda_s2000": 2,
         "nohesi_mercedes_c63_coupe": 1,
         "nohesi_lamborghini_urus_chris": 2,
+        "nohesi_brabus_rocket_900": 3,
         "nohesi_ferrari_812_nlargo": 2,
-        "nohesi_c63_23": 4,
-        "nohesi_brabus_rocket_900": 2,
+        "nohesi_c63_23": 5,
+        "nohesi_honda_s2000": 1,
         "nohesi_mitsubishi_evo_x_varis_hjckd": 1,
         "nohesi_m5_e60_hjckd": 1,
         "nohesi_mercedes_a45_brabus": 1,
@@ -147,17 +147,17 @@
         "nohesi_bmw_m4_g82_adro_chris": 1
       },
       "tyre_compound_distribution": {
-        "GRIP": 33,
+        "GRIP": 34,
         "REALISTIC": 2
       },
       "camera_distribution": {
         "First Person Camera": 22,
         "Hood Camera": 2,
         "Dashboard Camera": 3,
-        "Chase Camera": 8
+        "Chase Camera": 9
       },
       "run_time_histogram": [
-        18,
+        19,
         10,
         2,
         1,
@@ -218,10 +218,6 @@
           "prox_combo": 1.7
         },
         {
-          "prox_time": 14,
-          "prox_combo": 1.15
-        },
-        {
           "prox_time": 23,
           "prox_combo": 1.36
         },
@@ -236,6 +232,10 @@
         {
           "prox_time": 11,
           "prox_combo": 1.09
+        },
+        {
+          "prox_time": 49,
+          "prox_combo": 1.43
         },
         {
           "prox_time": 22,
@@ -283,6 +283,10 @@
         },
         {
           "prox_time": 10,
+          "prox_combo": 1.13
+        },
+        {
+          "prox_time": 10,
           "prox_combo": 1.71
         },
         {
@@ -312,130 +316,130 @@
       ]
     },
     "solo": {
-      "total_runs": 14920,
+      "total_runs": 16141,
       "mode_split": {
-        "solo": 14920,
+        "solo": 16141,
         "crew": 0
       },
       "input_distribution": {
-        "0": 10834,
-        "1": 3038,
-        "2": 1048
+        "0": 11719,
+        "1": 3285,
+        "2": 1137
       },
       "traffic_distribution": {
-        "Heavy": 749,
-        "V2": 14169
+        "Heavy": 829,
+        "V2": 15310
       },
       "cars_tally": {
-        "nohesi_volkswagen_golf_r_mk8": 1310,
-        "nohesi_bmw_x5m_f95": 514,
-        "nohesi_toyota_gr_yaris": 93,
-        "nohesi_lamborghini_huracan_lp610": 614,
-        "nohesi_honda_s2000": 630,
-        "nohesi_mclaren_600lt_novitec": 743,
-        "nohesi_audi_r8_gt": 147,
-        "nohesi_bmw_m4_g82_adro_chris": 1176,
-        "nohesituned_dodge_viper": 441,
-        "nohesi_lamborghini_huracan_stj": 89,
-        "nohesi_bmw_m340i_g20_chris": 842,
-        "nohesi_mercedes_c63_coupe": 706,
-        "nohesi_mazda_rx7_fc_vlct": 628,
-        "nohesi_hellcat_charger": 427,
-        "nohesi_m5_e60_hjckd": 874,
-        "nohesi_bmw_x3m_f97_adro": 427,
-        "nohesi_c63_23": 603,
-        "nohesi_mercedes_a45_brabus": 422,
-        "nohesi_bmw_m3_g80": 756,
-        "nohesi_lamborghini_svj_63": 593,
-        "nohesi_lamborghini_urus_chris": 453,
-        "nohesi_lexus_lc500": 573,
-        "nohesi_ferrari_812_nlargo": 605,
-        "nohesi_brabus_rocket_900": 762,
-        "nohesi_mitsubishi_evo_x_varis_hjckd": 492
+        "nohesi_volkswagen_golf_r_mk8": 1412,
+        "nohesi_bmw_x5m_f95": 567,
+        "nohesi_toyota_gr_yaris": 97,
+        "nohesi_lamborghini_huracan_lp610": 657,
+        "nohesi_honda_s2000": 673,
+        "nohesi_mclaren_600lt_novitec": 811,
+        "nohesi_audi_r8_gt": 150,
+        "nohesi_bmw_m4_g82_adro_chris": 1264,
+        "nohesituned_dodge_viper": 479,
+        "nohesi_lamborghini_huracan_stj": 92,
+        "nohesi_bmw_m340i_g20_chris": 905,
+        "nohesi_mercedes_c63_coupe": 757,
+        "nohesi_mazda_rx7_fc_vlct": 692,
+        "nohesi_hellcat_charger": 480,
+        "nohesi_m5_e60_hjckd": 950,
+        "nohesi_bmw_x3m_f97_adro": 467,
+        "nohesi_c63_23": 646,
+        "nohesi_mercedes_a45_brabus": 454,
+        "nohesi_bmw_m3_g80": 834,
+        "nohesi_lamborghini_urus_chris": 501,
+        "nohesi_lamborghini_svj_63": 642,
+        "nohesi_lexus_lc500": 604,
+        "nohesi_ferrari_812_nlargo": 649,
+        "nohesi_brabus_rocket_900": 817,
+        "nohesi_mitsubishi_evo_x_varis_hjckd": 541
       },
       "tyre_compound_distribution": {
-        "GRIP": 14421,
-        "REALISTIC": 212,
-        "RAIN": 220,
-        "DRIFT": 67
+        "GRIP": 15605,
+        "RAIN": 234,
+        "REALISTIC": 228,
+        "DRIFT": 74
       },
       "camera_distribution": {
-        "First Person Camera": 9948,
-        "Meta Camera": 139,
-        "Dashboard Camera": 786,
-        "Chase Camera": 3067,
-        "Custom Camera": 43,
-        "Hood Camera": 761,
-        "Bumper Camera": 176
+        "First Person Camera": 10754,
+        "Meta Camera": 152,
+        "Chase Camera": 3333,
+        "Dashboard Camera": 845,
+        "Custom Camera": 42,
+        "Hood Camera": 828,
+        "Bumper Camera": 187
       },
       "run_time_histogram": [
-        6541,
-        3482,
-        1839,
-        975,
-        644,
-        408,
-        275,
-        218,
-        185,
-        353
+        7087,
+        3773,
+        1971,
+        1046,
+        700,
+        440,
+        307,
+        236,
+        199,
+        382
       ],
       "rank_histogram": {
         "Listed": {
           "crew": 0,
-          "solo": 7452
+          "solo": 8062
         },
         "Noticed": {
           "crew": 0,
-          "solo": 3730
+          "solo": 4036
         },
         "Marked": {
           "crew": 0,
-          "solo": 2243
+          "solo": 2426
         },
         "Licensed": {
           "crew": 0,
-          "solo": 748
+          "solo": 809
         },
         "Ghost": {
           "crew": 0,
-          "solo": 597
+          "solo": 646
         },
         "Sanctioned": {
           "crew": 0,
-          "solo": 135
+          "solo": 145
         },
         "Certified": {
           "crew": 0,
-          "solo": 15
+          "solo": 17
         }
       },
       "score_histogram": {
-        "bucket_width": 106325170,
+        "bucket_width": 105157622,
         "counts": [
-          12960,
-          829,
-          286,
-          180,
-          118,
-          79,
-          63,
+          14019,
+          896,
+          323,
+          189,
+          121,
+          94,
+          66,
           39,
-          30,
-          22,
-          30,
+          37,
+          27,
           26,
-          23,
-          22,
+          28,
+          28,
           17,
+          16,
           15,
-          4,
-          9,
-          11,
-          157
+          10,
+          8,
+          14,
+          168
         ],
-        "cutoff_score": 2126503391,
-        "max_score": 75744288863
+        "cutoff_score": 2103152427,
+        "max_score": 108326070257
       }
     },
     "realistic": {
